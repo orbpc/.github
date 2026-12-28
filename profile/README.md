@@ -1,19 +1,15 @@
 [![ORBPC](https://raw.githubusercontent.com/orbpc/.github/main/profile/header.png)](https://orbpc.ai/)
 
-## Build for the desk
+Software development kits, prebuilt device firmware, and communication protocol specifications for ORBPC hardware products.
 
-[**CODEEGGS**](https://orbpc.ai/codeeggs/) is an ambient desk display for focus and AI alerts. A quick glance can tell you when a focus session ends or when an AI task needs your attention.
+## Repositories
 
-### CODEEGGS SDK
+| Repository | Scope | Language | Latest Release |
+| :--- | :--- | :--- | :--- |
+| [`orbpc/codeeggs-display-sdk`](https://github.com/orbpc/codeeggs-display-sdk) | Host C99/C++17 UART display driver SDK, wire protocol headers, and prebuilt display module firmware for CODEEGGS (`800 x 480`, ABI `0x00010001`) | C99 / C++17 | `v1.1.0` |
 
-We’re preparing the first public release of the **display driver and C SDK**. We plan to include build instructions and a small example that draws to the screen.
+## Documentation & Support
 
-[**Explore the SDK repository →**](https://github.com/orbpc/codeeggs-sdk)　·　[Releases](https://github.com/orbpc/codeeggs-sdk/releases)
-
-### What would you put on your display?
-
-Share a sketch, describe the event that should trigger it, or tell us which platform you develop on. [Start a conversation in Issues →](https://github.com/orbpc/codeeggs-sdk/issues)
-
----
-
-[ORBPC](https://orbpc.ai/) · [CODEEGGS](https://orbpc.ai/codeeggs/) · [Developer feedback](https://github.com/orbpc/codeeggs-sdk/issues)
+- Product specifications: [orbpc.ai/codeeggs](https://orbpc.ai/codeeggs/)
+- SDK integration guide: [`codeeggs-display-sdk/docs/integration-guide.md`](https://github.com/orbpc/codeeggs-display-sdk/blob/main/docs/integration-guide.md)
+- Bug reports and technical issues: [`orbpc/codeeggs-display-sdk/issues`](https://github.com/orbpc/codeeggs-display-sdk/issues)
